@@ -1,3 +1,5 @@
+In this portion, I have demonstrated my knowledge for one of the courses that I have taken for Big Data Management, primarily using containers and learning about the architecture and its extensions as shown below:
+
 # big-data-management-analytics
 Course projects for Big Data Management and Analytics: MapReduce, Spark, and other large-scale data processing.
 
